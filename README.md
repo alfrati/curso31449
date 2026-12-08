@@ -1,4 +1,4 @@
-# Curso Python para Ecologia da Paisagem · pasta do curso
+# Curso 31449 - Introdução ao Python
 
 ## Como instalar no Google Drive
 
